@@ -1,0 +1,2 @@
+Workflow 'Showcase Mobile und Web': Zusicherung 'textContains' erzeugt einen Gleichheitsvergleich; der IST-Wert ist ein Platzhalter und muss von Hand ergaenzt werden.
+Config file 'pom.xml' did not declare Selenium, Appium client — replaced by the java/playwright default. The default is missing Selenium, Appium client.
